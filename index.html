@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan — Premium Creative Freelancer. Web Design, Branding & Frontend Development." />
+  <title>Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     CUSTOM CURSOR
+ ══════════════════════════════════════════ -->
+<!-- <div id="cursor-dot"></div>
+<div id="cursor-ring"></div> -->
+
+<!-- ══════════════════════════════════════════
+     MOBILE MENU
+══════════════════════════════════════════ -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<header id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">Mohamed Ibrahim</a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-btn" onclick="toggleTheme()" aria-label="Toggle dark mode">☀️</button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<section id="home">
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Glowing background orbs -->
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+
+  <!-- Orbiting circle decoration -->
+  <div class="hero-orbit"></div>
+
+  <div class="container hero-content">
+    <!-- Badge -->
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Available for new projects
+    </div>
+
+    <!-- Title -->
+    <h1 class="hero-title">
+      Mohamed <span class="gradient-text">Ibrahim</span><br>
+      Digital Experiences
+    </h1>
+
+    <!-- Subtitle -->
+    <p class="hero-subtitle">
+      Designer & Web Developer
+I create modern digital experiences that combine performance with clean, professional design.
+    </p>
+
+    <!-- CTAs -->
+    <div class="hero-buttons">
+      <a href="#portfolio" class="btn-primary magnetic">
+        View My Work
+        <span>&#8594;</span>
+      </a>
+      <a href="#contact" class="btn-secondary magnetic">
+        Contact Me
+        <span>&#9993;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Image -->
+      <div class="about-image-wrap reveal-left">
+        <div class="about-avatar"><img src="WhatsApp Image 2026-04-09 at 10.07.03 PM.jpeg" alt="pic"> </div>
+        <div class="about-avatar-ring"></div>
+      </div>
+
+      <!-- Content -->
+      <div class="reveal-right">
+        <div class="section-header" style="margin-bottom:32px;">
+          <h2>About Me</h2>
+          <div class="line"></div>
+        </div>
+
+        <div class="about-text">
+          <h3>Designer & Web Developer<br>building with precision.</h3>
+          <p>
+              I'm Mohamed Ibrahim, a technology student,
+              designer, and programmer. I have experience in design and have worked on previous projects,
+              which helped me develop a strong visual sense and a good understanding of user experience.
+              I'm currently learning web development (Front-End & Back-End) and aiming to become a professional Full Stack Developer.
+              I focus on building projects that combine strong performance with professional design,
+              and I’m always improving my skills and gaining new experience.
+          </p>
+
+          <!-- Skill Cards -->
+          <div class="skills-grid">
+            <div class="skill-card glass">Designer</div>
+            <div class="skill-card glass">BackEnd Development</div>
+            <div class="skill-card glass">Frontend Development</div>
+            <div class="skill-card glass">Creative Strategy</div>
+          </div>
+
+          <!-- Stats -->
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-number" data-target="5" data-suffix="+">0+</span>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="120" data-suffix="+">0+</span>
+              <div class="stat-label">Projects</div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="98" data-suffix="%">0%</span>
+              <div class="stat-label">Satisfaction</div>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="40" data-suffix="+">0+</span>
+              <div class="stat-label">Clients</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SERVICES
+══════════════════════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="section-header center reveal">
+      <h2>My Skills</h2>
+      <div class="line"></div>
+      <p style="color:var(--text-muted);max-width:560px;margin:16px auto 0;">
+          I have a set of skills in both web development and design,
+          and I use them together to build complete projects that combine strong performance with professional visuals.
+          I’m always working on improving my skills and keeping up with the latest technologies.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card glass reveal" data-delay="0">
+        <div class="service-icon"><img src="photoshop.png" alt="pic"></div>
+        <h3>Adobe Photoshop</h3>
+        <p>Creating and editing high-quality visuals</p>
+      </div>
+      <div class="service-card glass reveal" data-delay="0">
+        <div class="service-icon"><img src="illustrator.png" alt="pic"></div>
+        <h3>Adobe illustrator</h3>
+        <p>Designing vector graphics and logos</p>
+      </div>
+
+      <div class="service-card glass reveal" data-delay="100">
+        <div class="service-icon"><img src="html.png" alt="pic"></div>
+        <h3>Html</h3>
+        <p>Structuring clean and well-organized web pages</p>
+      </div>
+
+      <div class="service-card glass reveal" data-delay="200">
+        <div class="service-icon"><img src="js.png" alt="pic"></div>
+        <h3>JavaScript</h3>
+        <p>Adding interactivity and dynamic behavior</p>
+      </div>
+
+      <div class="service-card glass reveal" data-delay="300">
+        <div class="service-icon"><img src="css-3.png" alt="pic"></div>
+        <h3>CSS</h3>
+        <p>Creating modern, responsive designs</p>
+      </div>
+      <div class="service-card glass reveal" data-delay="300">
+        <div class="service-icon"><img src="idea.png" alt="pic"></div>
+        <h3>Problem Solving</h3>
+        <p>Ability to analyze problems and find effective solutions</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PORTFOLIO
+══════════════════════════════════════════ -->
+<section id="portfolio">
+  <div class="container">
+    <div class="portfolio-header">
+      <div class="section-header" style="margin-bottom:0;">
+        <h2>Selected Work</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="filter-btns">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+
+      </div>
+    </div>
+
+    <div class="portfolio-grid">
+      
+      <!-- Card 1 -->
+      <div class="portfolio-item reveal" data-cat="web">
+        <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#052659,#5483B3);">
+          <div class="portfolio-placeholder">01</div>
+        </div>
+        <div class="portfolio-overlay">
+          <img src="WhatsApp Image 2026-04-09 at 10.36.07 PM.jpeg" alt="pic">
+          <div class="cat">Web</div>
+          <h3>Fintech Dashboard</h3>
+          <a href="https://mohamed-ibrahim-code.github.io/APPEXY./" target="_blank">
+            <div class="portfolio-eye">👁</div>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="portfolio-item reveal" data-cat="web" data-delay="80">
+        <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#021024,#7DA0CA);">
+          <div class="portfolio-placeholder">02</div>
+        </div>
+        <div class="portfolio-overlay">
+          <img src="WhatsApp Image 2026-04-09 at 10.41.38 PM.jpeg" alt="pic">
+          <div class="cat">Branding</div>
+          <h3>Lumina Brand Identity</h3>
+          <a href="https://mohamed-ibrahim-code.github.io/..Furni../" target="_blank">
+            <div class="portfolio-eye">👁</div>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Card 3 -->
+      
+      <div class="portfolio-item reveal" data-cat="web" data-delay="160">
+        <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#5483B3,#C1E8FF);">
+          <div class="portfolio-placeholder">03</div>
+        </div>
+        <div class="portfolio-overlay">
+          <img src="WhatsApp Image 2026-04-09 at 10.42.13 PM.jpeg" alt="pic">
+          <div class="cat">Design</div>
+          <h3>E-Commerce App</h3>
+          <a href="https://mohamed-ibrahim-code.github.io/Restaurant-2./" target="_blank">
+            <div class="portfolio-eye">👁</div>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Card 4 -->
+      
+      <div class="portfolio-item reveal" data-cat="web" data-delay="240">
+        <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#052659,#C1E8FF);">
+          <div class="portfolio-placeholder">04</div>
+        </div>
+        <div class="portfolio-overlay">
+          <img src="WhatsApp Image 2026-04-09 at 10.43.41 PM.jpeg" alt="pic">
+          <div class="cat">Social Media</div>
+          <h3>Cyber Campaign</h3>
+          <a href="https://mohamed-ibrahim-code.github.io/strict/" target="_blank">
+            <div class="portfolio-eye">👁</div>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Card 5 -->
+      <div class="portfolio-item reveal" data-cat="design" data-delay="320">
+        <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#7DA0CA,#021024);">
+          <div class="portfolio-placeholder">05</div>
+        </div>
+        <div class="portfolio-overlay">
+          <img src="WhatsApp Image 2026-04-09 at 11.55.49 PM.jpeg" alt="pic">
+          <div class="cat">Web</div>
+          <h3>Arch Studio Site</h3>
+            <a href="https://www.behance.net/a8699ee7" target="_blank">
+              <div class="portfolio-eye">👁</div>
+            </a>
+        </div>
+      </div>
+      
+      <!-- Card 6 -->
+      <div class="portfolio-item reveal" data-cat="design" data-delay="400">
+        <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#C1E8FF,#052659);">
+          <div class="portfolio-placeholder">06</div>
+        </div>
+
+        <div class="portfolio-overlay">
+          <img src="Untitled-1.jpg" alt="pic">
+          <div class="cat">Design</div>
+          <h3>Analytics Platform</h3>
+            <a href="https://www.behance.net/a8699ee7" target="_blank">
+              <div class="portfolio-eye">👁</div>
+            </a>
+        </div>
+      </div>
+        
+        <!-- Card 7 -->
+        <div class="portfolio-item reveal cardd" id="hide" data-cat="design" data-delay="400">
+          <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#C1E8FF,#052659);">
+            <div class="portfolio-placeholder">07 </div>
+          </div>
+          <div class="portfolio-overlay">
+            <img src="IMG-20221027-WA0079.jpg" alt="pic">
+            <div class="cat">Design</div>
+            <h3>Analytics Platform</h3>
+            <a href="https://www.behance.net/a8699ee7" target="_blank">
+              <div class="portfolio-eye">👁</div>
+            </a>
+          </div>
+        </div>
+        <!-- Card 8 -->
+        <div class="portfolio-item reveal cardd" id="hide" data-cat="design" data-delay="400">
+          <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#C1E8FF,#052659);">
+            <div class="portfolio-placeholder">08</div>
+          </div>
+          <div class="portfolio-overlay">
+            <img src="amir-hanna-sweUF7FcyP4-unsplash (2).jpg" alt="pic">
+            <div class="cat">Design</div>
+            <h3>Analytics Platform</h3>
+            <a href="https://www.behance.net/a8699ee7" target="_blank">
+              <div class="portfolio-eye">👁</div>
+            </a>
+          </div>
+        </div>
+        <!-- Card 9 -->
+
+        <div class="portfolio-item reveal cardd" id="hide" data-cat="design" data-delay="400">
+          <div class="portfolio-thumb" style="width:100%;height:100%;background:linear-gradient(135deg,#C1E8FF,#052659);">
+            <div class="portfolio-placeholder">09</div>
+          </div>
+          <div class="portfolio-overlay">
+            <img src="777.jpg" alt="pic">
+            <div class="cat">Design</div>
+            <h3>Analytics Platform</h3>
+            <a href="https://www.behance.net/a8699ee7" target="_blank">
+              <div class="portfolio-eye">👁</div>
+            </a>
+          </div>
+        </div>
+     
+
+    </div>
+
+    <div class="portfolio-more reveal">
+      <button id="btn" class="btn-secondary magnetic ">View All Projects</button>
+      <!-- <a href="#hide" class="btn-secondary magnetic">View All Projects</a> -->
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div class="contact-info reveal-left">
+        <h2>
+          Let's Create Something
+          <span class="gradient-text">Remarkable</span>
+        </h2>
+        <p>
+          Ready to elevate your brand? Drop me a line and let's discuss
+          how we can work together to achieve your goals.
+        </p>
+
+        <div class="contact-details">
+          <a href="mailto:hello@alexmorgan.co" class="contact-item glass">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">hello@mohamed-ibrahim-code</div>
+            </div>
+          </a>
+          <div class="contact-item glass">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-value">0114 002 8501</div>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-value">Cairo, alsayidat zaynab</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--text-muted);margin-bottom:12px;">Connect</p>
+          <div class="social-links-row">
+            <a href="#" class="social-btn" aria-label="Instagram">f</a>
+            <a href="#" class="social-btn" aria-label="Dribbble">in</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrap glass reveal-right">
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send a Message</h3>
+
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="example@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit" id="submit-btn">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#home" class="footer-logo">mohamed_ibrahim</a>
+
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="#" class="footer-social" aria-label="X">f</a>
+        <a href="#" class="footer-social" aria-label="LinkedIn">in</a>
+
+      </div>
+    </div>
+
+    <div class="footer-copy">
+      &copy; <span id="year"></span> mohamed-ibrahim. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="sc.js"></script>
+<script>
+  // Set current year in footer
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html
